@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Board — Open Roles</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to internship listings</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>Internship Board</h1>
+        <p class="subtitle">Browse student and early-career opportunities across engineering and design.</p>
+      </div>
+      <p id="results-count" class="results-count" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <section class="controls" aria-label="Filter internships">
+      <div class="control-group">
+        <label for="search-input">Search by role, company, or location</label>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="e.g., Backend, Remote, Bengaluru..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="control-group">
+        <label for="domain-select">Domain</label>
+        <select id="domain-select">
+          <option value="all">All Domains</option>
+          <option value="Full Stack">Full Stack</option>
+          <option value="Backend & Cloud">Backend & Cloud</option>
+          <option value="AI & Data">AI & Data</option>
+          <option value="UI/UX & Product">UI/UX & Product</option>
+        </select>
+      </div>
+
+      <div class="control-actions">
+        <button id="reset-btn" type="button" class="btn-secondary">Reset Filters</button>
+      </div>
+    </section>
+
+    <div id="status-banner" class="status-banner" role="alert" hidden></div>
+
+    <section aria-label="Internship listings">
+      <ul id="internship-list" class="card-grid"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built with semantic HTML, CSS, and vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
